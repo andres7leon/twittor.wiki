@@ -1,0 +1,5 @@
+# pasos
+
+* descargar
+* clonar
+* correr
